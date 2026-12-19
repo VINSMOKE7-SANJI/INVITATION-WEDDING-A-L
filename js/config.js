@@ -31,7 +31,7 @@ const CONFIG = {
 
   // Link live streaming (YouTube/Instagram/Zoom, dll). Kosongkan ("") kalau
   // tidak ada live streaming -- section-nya otomatis akan disembunyikan.
-  liveStreamingURL: "",
+  liveStreamingURL: "https://www.youtube.com/live/dzolfwJqS-E?si=YeIrwT5yeBMPqsgY",
 
   // Footer iklan "Order Undangan Digital" -- nomor WhatsApp tujuan.
   footerAdWhatsApp: "6281246211461",
